@@ -5,9 +5,11 @@ Analytics and reporting layer built on top of [`courier-logistics-erd`](https://
 ## Structure
 - `sql/analysis_queries.sql`: Analytical SQL queries using CTEs, aggregations, and window functions.
 - `docs/kpi_report.md`: Executive KPI summary, bottlenecks, and actionable business recommendations.
-## Dashboard
-![Logistics Dashboard](docs/dashboard.PNG)
+
 ## Key Questions Answered
 - What is the on-time delivery rate and average turnaround time by hub?
 - Which couriers have the highest completion and collection efficiency?
 - Where is Cash-on-Delivery (COD) stuck between expected, collected, and settled amounts?
+
+## Dashboard
+![Logistics Dashboard](docs/dashboard.PNG)
